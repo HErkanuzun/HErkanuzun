@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
       - name: Generate the profile summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
