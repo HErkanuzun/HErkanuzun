@@ -41,23 +41,29 @@ A free, open-source **AI-assisted game production studio for Windows**. Describe
 
 <table>
 <tr>
-<td align="center" width="20%">
+<td align="center" width="33%">
 <a href="https://github.com/HErkanuzun/BrokenScreenResizer"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenScreenResizer/main/docs/images/logo.png" width="64" alt="Broken Screen Resizer"/><br/><b>Screen Resizer</b></a><br/>
 <sub>Hide the cracked part of your monitor, use the rest like a full screen</sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="33%">
 <a href="https://github.com/HErkanuzun/BrokenDiskResizer"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenDiskResizer/main/src/logo.png" width="64" alt="Broken Disk Resizer"/><br/><b>Disk Resizer</b></a><br/>
 <sub>Find bad sectors and partition only the healthy part of the disk</sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="33%">
 <a href="https://github.com/HErkanuzun/BrokenSpaceFinder"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenSpaceFinder/main/src/logo.png" width="64" alt="Broken Space Finder"/><br/><b>Space Finder</b></a><br/>
 <sub>What keeps filling your SSD? Find it, clean it safely</sub>
 </td>
-<td align="center" width="20%">
+</tr>
+<tr>
+<td align="center" width="33%">
 <a href="https://github.com/HErkanuzun/BrokenMicrophone"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenMicrophone/main/src/logo.png" width="64" alt="Broken Microphone"/><br/><b>Microphone</b></a><br/>
 <sub>Turn your phone into your PC's mic, just scan a QR code</sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="33%">
+<a href="https://github.com/HErkanuzun/BrokenOpener"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenOpener/main/src/logo.png" width="64" alt="Broken Opener"/><br/><b>Opener</b></a> <sup>beta</sup><br/>
+<sub>Open the ISO, BIN, RAR and 7z downloads Windows can't, and find the setup inside</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://github.com/HErkanuzun/BrokenHub"><img src="https://raw.githubusercontent.com/HErkanuzun/BrokenHub/main/src/logo.png" width="64" alt="Broken Hub"/><br/><b>Hub</b></a><br/>
 <sub>Install, update and launch all of them from one place</sub>
 </td>
